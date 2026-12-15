@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works · FundRise</title><meta name="description" content="How FundRise all-or-nothing crowdfunding works for backers and creators, including fees."><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="logo" href="index.html"><span class="leaf">🌱</span>Fund<b>Rise</b></a>
+<nav id="mainNav"><a href="explore.html">Explore</a><a href="categories.html">Categories</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a></nav>
+<div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="icon-btn" href="dashboard.html?tab=saved" aria-label="Saved campaigns" style="display:grid;place-items:center">♡<span class="dot" id="saveDot" style="display:none">0</span></a>
+<a class="icon-btn" href="dashboard.html?tab=notifs" aria-label="Notifications" style="display:grid;place-items:center">🔔<span class="dot" id="bellDot" style="display:none">0</span></a>
+<span id="authArea"></span><a class="btn coral small sell-btn" href="start.html">＋ Start a campaign</a>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap" style="max-width:900px"><h1 style="font-size:44px">How FundRise works</h1>
+<p style="font-size:18px;color:var(--muted)">Crowdfunding without the guesswork: public budgets, all-or-nothing funding and updates until the work is done.</p>
+<h2 style="margin-top:38px">For backers</h2><div class="steps">
+<div class="step"><b class="num">1</b><h3>Find &amp; read</h3><p class="meta">Every campaign shows its story, itemised budget, timeline and honest risks. Check the creator's verification badge and past campaigns.</p></div>
+<div class="step"><b class="num">2</b><h3>Pledge a tier</h3><p class="meta">Pick a reward or pledge any amount from ৳50. Nothing is charged today — all-or-nothing protects you completely.</p></div>
+<div class="step"><b class="num">3</b><h3>Watch it rise</h3><p class="meta">If the goal is reached, your card is charged and rewards follow the creator's timeline. If not, your pledge simply evaporates. Cancel anytime before close.</p></div></div>
+<h2 style="margin-top:38px">For creators</h2><div class="steps">
+<div class="step"><b class="num">1</b><h3>Build your page</h3><p class="meta">Title, story, budget and reward tiers — our fee calculator shows exactly what you will receive before you launch.</p></div>
+<div class="step"><b class="num">2</b><h3>Rally your people</h3><p class="meta">Most successful campaigns raise their first 30% from people who already know them. Share early, post updates often.</p></div>
+<div class="step"><b class="num">3</b><h3>Deliver &amp; report</h3><p class="meta">Funds arrive within 7 days of success. Post photo updates, fulfil rewards and publish final accounts — your reputation funds your next campaign.</p></div></div>
+<div class="panel" style="margin-top:38px"><h3>Fees, plainly</h3>
+<div class="kv"><span>Listing a campaign</span><b>Free</b></div>
+<div class="kv"><span>FundRise fee (only if funded)</span><b>5% of funds raised</b></div>
+<div class="kv"><span>Payment processing</span><b>2.9% of funds raised</b></div>
+<div class="kv"><span>If the goal is missed</span><b>৳0 — all pledges refunded automatically</b></div></div>
+<div class="cta" style="margin-top:30px"><h2>Ready when you are</h2><p>Ten minutes to launch. A community to carry it.</p><a class="btn" href="start.html">＋ Start a campaign</a></div></div></main>
+<footer><div class="foot-grid"><div><a class="logo" href="index.html">🌱Fund<b>Rise</b></a>
+<p style="opacity:.88">Bangladesh's crowdfunding home for community projects, small businesses and bright ideas — all-or-nothing funding, transparent budgets, backers first.</p></div>
+<div><h4>Discover</h4><a href="explore.html">Explore campaigns</a><a href="categories.html">Categories</a><a href="start.html">Start a campaign</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+<div><h4>The Friday letter</h4><p style="opacity:.88">Three campaigns worth your taka and one success story, every Friday morning.</p>
+<form class="news" id="newsForm"><input type="email" required placeholder="Your email" aria-label="Email for newsletter"><button class="btn coral" type="submit">Join</button></form></div></div>
+<p style="text-align:center;opacity:.72;margin-top:34px">© 2026 FundRise Ltd. · Dhanmondi, Dhaka, Bangladesh · Small pledges, rising together.</p></footer>
+<div id="toast" role="status"></div>
+<div class="modal hidden" id="modal"><div class="modal-box"><button class="icon-btn modal-x" id="modalX" aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

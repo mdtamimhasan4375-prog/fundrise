@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explore campaigns · FundRise</title><meta name="description" content="Search and filter live crowdfunding campaigns across Bangladesh by category, progress and time left."><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="logo" href="index.html"><span class="leaf">🌱</span>Fund<b>Rise</b></a>
+<nav id="mainNav"><a href="explore.html">Explore</a><a href="categories.html">Categories</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a></nav>
+<div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="icon-btn" href="dashboard.html?tab=saved" aria-label="Saved campaigns" style="display:grid;place-items:center">♡<span class="dot" id="saveDot" style="display:none">0</span></a>
+<a class="icon-btn" href="dashboard.html?tab=notifs" aria-label="Notifications" style="display:grid;place-items:center">🔔<span class="dot" id="bellDot" style="display:none">0</span></a>
+<span id="authArea"></span><a class="btn coral small sell-btn" href="start.html">＋ Start a campaign</a>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap"><div class="sec-head"><div><h2 style="font-size:40px">Explore campaigns</h2><p id="resCount">Loading…</p></div><a class="btn coral" href="start.html">＋ Start a campaign</a></div>
+<div class="filters">
+<label>Search<input id="fQ" placeholder="Title, place, creator…"></label>
+<label>Category<select id="fCat"><option value="">All categories</option><option>Technology</option><option>Community</option><option>Environment</option><option>Education</option><option>Health</option><option>Arts & Culture</option><option>Food & Farming</option><option>Small Business</option></select></label>
+<label>Minimum funded<select id="fPct"><option value="">Any progress</option><option value="25">25%+</option><option value="50">50%+</option><option value="75">75%+</option><option value="90">90%+</option></select></label>
+<label>Sort by<select id="fSort"><option value="trending">Trending</option><option value="raised">Most raised</option><option value="backers">Most backers</option><option value="pct">Closest to goal</option><option value="ending">Ending soonest</option></select></label>
+<label class="checkline"><input type="checkbox" id="fEnding"> Ending within 10 days</label>
+<label class="checkline"><input type="checkbox" id="fNearly"> Almost funded (75%+)</label>
+</div><div class="grid" id="exploreGrid"></div></div></main>
+<footer><div class="foot-grid"><div><a class="logo" href="index.html">🌱Fund<b>Rise</b></a>
+<p style="opacity:.88">Bangladesh's crowdfunding home for community projects, small businesses and bright ideas — all-or-nothing funding, transparent budgets, backers first.</p></div>
+<div><h4>Discover</h4><a href="explore.html">Explore campaigns</a><a href="categories.html">Categories</a><a href="start.html">Start a campaign</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+<div><h4>The Friday letter</h4><p style="opacity:.88">Three campaigns worth your taka and one success story, every Friday morning.</p>
+<form class="news" id="newsForm"><input type="email" required placeholder="Your email" aria-label="Email for newsletter"><button class="btn coral" type="submit">Join</button></form></div></div>
+<p style="text-align:center;opacity:.72;margin-top:34px">© 2026 FundRise Ltd. · Dhanmondi, Dhaka, Bangladesh · Small pledges, rising together.</p></footer>
+<div id="toast" role="status"></div>
+<div class="modal hidden" id="modal"><div class="modal-box"><button class="icon-btn modal-x" id="modalX" aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

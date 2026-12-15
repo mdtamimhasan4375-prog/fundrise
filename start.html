@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start a campaign · FundRise</title><meta name="description" content="Launch your crowdfunding campaign free. Fee calculator, reward tiers and draft saving included."><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="logo" href="index.html"><span class="leaf">🌱</span>Fund<b>Rise</b></a>
+<nav id="mainNav"><a href="explore.html">Explore</a><a href="categories.html">Categories</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a></nav>
+<div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="icon-btn" href="dashboard.html?tab=saved" aria-label="Saved campaigns" style="display:grid;place-items:center">♡<span class="dot" id="saveDot" style="display:none">0</span></a>
+<a class="icon-btn" href="dashboard.html?tab=notifs" aria-label="Notifications" style="display:grid;place-items:center">🔔<span class="dot" id="bellDot" style="display:none">0</span></a>
+<span id="authArea"></span><a class="btn coral small sell-btn" href="start.html">＋ Start a campaign</a>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap"><div class="form-card wide" style="margin-top:10px">
+<h1 style="font-size:38px">Start your campaign 🚀</h1>
+<p class="meta" style="font-size:16px">Free to launch, 5% only if you succeed. Tell it honestly — backers fund people they trust.</p>
+<div id="startGate"></div>
+<form id="startForm">
+<div class="field"><label for="sTitle">Campaign title</label><input id="sTitle" placeholder="Solar Lanterns for 2,000 Char Families" required><div class="hint">Specific beats clever: what, for whom, how many.</div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div class="field"><label for="sCat">Category</label><select id="sCat"><option>Technology</option><option>Community</option><option>Environment</option><option>Education</option><option>Health</option><option>Arts & Culture</option><option>Food & Farming</option><option>Small Business</option></select></div>
+<div class="field"><label for="sLoc">Location</label><input id="sLoc" placeholder="Kurigram, Bangladesh" required></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div class="field"><label for="sGoal">Funding goal (৳)</label><input id="sGoal" type="number" min="10000" step="1000" value="500000" required></div>
+<div class="field"><label for="sDays">Campaign length (days)</label><select id="sDays"><option>14</option><option>21</option><option selected>30</option><option>45</option><option>60</option></select></div></div>
+<div class="panel" style="box-shadow:none"><h3>💰 Fee calculator</h3><div id="feeBox"></div></div>
+<div class="field"><label for="sTagline">One-line summary</label><input id="sTagline" placeholder="Safe light after dark for river-island homes" required maxlength="120"></div>
+<div class="field"><label for="sStory">Your story</label><textarea id="sStory" rows="6" placeholder="Who are you, what have you already done, what will this money do, and how will backers know it worked? (120+ characters)" required></textarea></div>
+<div class="field"><label for="sImpact">Expected impact</label><input id="sImpact" placeholder="2,000 households lit · 3,400 litres of kerosene saved monthly"></div>
+<div class="field"><label>Cover photo</label><div class="gallery-pick" id="imgPick"></div><div class="hint">Choose the photo that best tells your story.</div></div>
+<h3 style="margin-top:28px">🎁 Reward tiers</h3><div id="tierBuilder"></div>
+<button type="button" class="btn ghost" id="addTierBtn">＋ Add another tier</button>
+<div style="display:flex;gap:12px;margin-top:30px;flex-wrap:wrap">
+<button class="btn coral" type="submit" style="flex:1;padding:15px;font-size:17px">Launch campaign</button>
+<button class="btn ghost" type="button" id="saveDraftBtn">Save draft</button></div>
+<p class="hint" style="text-align:center;margin-top:14px">By launching you agree to publish final accounts and fulfil every reward tier.</p>
+</form></div></div></main>
+<footer><div class="foot-grid"><div><a class="logo" href="index.html">🌱Fund<b>Rise</b></a>
+<p style="opacity:.88">Bangladesh's crowdfunding home for community projects, small businesses and bright ideas — all-or-nothing funding, transparent budgets, backers first.</p></div>
+<div><h4>Discover</h4><a href="explore.html">Explore campaigns</a><a href="categories.html">Categories</a><a href="start.html">Start a campaign</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+<div><h4>The Friday letter</h4><p style="opacity:.88">Three campaigns worth your taka and one success story, every Friday morning.</p>
+<form class="news" id="newsForm"><input type="email" required placeholder="Your email" aria-label="Email for newsletter"><button class="btn coral" type="submit">Join</button></form></div></div>
+<p style="text-align:center;opacity:.72;margin-top:34px">© 2026 FundRise Ltd. · Dhanmondi, Dhaka, Bangladesh · Small pledges, rising together.</p></footer>
+<div id="toast" role="status"></div>
+<div class="modal hidden" id="modal"><div class="modal-box"><button class="icon-btn modal-x" id="modalX" aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

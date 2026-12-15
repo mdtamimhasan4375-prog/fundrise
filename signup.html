@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create account · FundRise</title><meta name="description" content="Join FundRise to back campaigns and launch your own."><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="logo" href="index.html"><span class="leaf">🌱</span>Fund<b>Rise</b></a>
+<nav id="mainNav"><a href="explore.html">Explore</a><a href="categories.html">Categories</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a></nav>
+<div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="icon-btn" href="dashboard.html?tab=saved" aria-label="Saved campaigns" style="display:grid;place-items:center">♡<span class="dot" id="saveDot" style="display:none">0</span></a>
+<a class="icon-btn" href="dashboard.html?tab=notifs" aria-label="Notifications" style="display:grid;place-items:center">🔔<span class="dot" id="bellDot" style="display:none">0</span></a>
+<span id="authArea"></span><a class="btn coral small sell-btn" href="start.html">＋ Start a campaign</a>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap"><div class="form-card"><h1 style="font-size:34px">Join FundRise 🌱</h1><p class="meta">Back campaigns, launch your own, and watch small pledges rise.</p>
+<form id="signupForm"><div class="field"><label for="suName">Full name</label><input id="suName" required placeholder="Your full name"><div class="err" id="suNameErr"></div></div>
+<div class="field"><label for="suEmail">Email</label><input id="suEmail" type="email" required placeholder="you@example.com"><div class="err" id="suEmailErr"></div></div>
+<div class="field"><label for="suPw">Password</label><input id="suPw" type="password" required placeholder="At least 8 characters"><div class="err" id="suPwErr"></div></div>
+<div class="field"><label for="suPw2">Confirm password</label><input id="suPw2" type="password" required placeholder="Repeat your password"><div class="err" id="suPw2Err"></div></div>
+<button class="btn coral" type="submit" style="width:100%;padding:14px">Create account</button></form>
+<p class="meta" style="text-align:center;margin-top:18px">Already have an account? <a href="login.html" style="color:var(--coral)"><b>Sign in</b></a></p></div></div></main>
+<footer><div class="foot-grid"><div><a class="logo" href="index.html">🌱Fund<b>Rise</b></a>
+<p style="opacity:.88">Bangladesh's crowdfunding home for community projects, small businesses and bright ideas — all-or-nothing funding, transparent budgets, backers first.</p></div>
+<div><h4>Discover</h4><a href="explore.html">Explore campaigns</a><a href="categories.html">Categories</a><a href="start.html">Start a campaign</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+<div><h4>The Friday letter</h4><p style="opacity:.88">Three campaigns worth your taka and one success story, every Friday morning.</p>
+<form class="news" id="newsForm"><input type="email" required placeholder="Your email" aria-label="Email for newsletter"><button class="btn coral" type="submit">Join</button></form></div></div>
+<p style="text-align:center;opacity:.72;margin-top:34px">© 2026 FundRise Ltd. · Dhanmondi, Dhaka, Bangladesh · Small pledges, rising together.</p></footer>
+<div id="toast" role="status"></div>
+<div class="modal hidden" id="modal"><div class="modal-box"><button class="icon-btn modal-x" id="modalX" aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

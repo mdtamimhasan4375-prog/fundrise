@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crowdfunding for Bangladesh's brightest ideas · FundRise</title><meta name="description" content="Back community projects, small businesses and bright ideas across Bangladesh. All-or-nothing funding, transparent budgets."><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="logo" href="index.html"><span class="leaf">🌱</span>Fund<b>Rise</b></a>
+<nav id="mainNav"><a href="explore.html">Explore</a><a href="categories.html">Categories</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a></nav>
+<div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="icon-btn" href="dashboard.html?tab=saved" aria-label="Saved campaigns" style="display:grid;place-items:center">♡<span class="dot" id="saveDot" style="display:none">0</span></a>
+<a class="icon-btn" href="dashboard.html?tab=notifs" aria-label="Notifications" style="display:grid;place-items:center">🔔<span class="dot" id="bellDot" style="display:none">0</span></a>
+<span id="authArea"></span><a class="btn coral small sell-btn" href="start.html">＋ Start a campaign</a>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main>
+<section class="hero"><div class="hero-in"><span class="live-pill"><i></i> LIVE NOW · 1,840 campaigns raising this week</span>
+<h1>Small pledges. <em>Big rises.</em></h1>
+<p>FundRise is where Bangladesh backs its own — solar lanterns for char families, libraries that float, bakeries owned by the women who run them. Every campaign is all-or-nothing, every budget is public.</p>
+<form class="searchbar" id="heroSearch"><label>Search campaigns<input id="hq" placeholder="Solar, library, bakery, girls coding…"></label>
+<label>Category<select id="hcat"><option value="">All categories</option><option>Technology</option><option>Community</option><option>Environment</option><option>Education</option><option>Health</option><option>Arts & Culture</option><option>Food & Farming</option><option>Small Business</option></select></label>
+<button class="btn coral" type="submit">🔍 Search</button></form>
+<div class="stats"><div><b>৳48 crore</b><span>raised for creators</span></div><div><b>312,000+</b><span>backers</span></div><div><b>4,260</b><span>campaigns funded</span></div><div><b>78%</b><span>reach their goal</span></div></div>
+</div></section>
+<div class="wrap"><div class="sec-head"><div><h2>🔥 Trending now</h2><p>The campaigns Bangladesh is backing today.</p></div><a class="btn ghost" href="explore.html">All campaigns →</a></div>
+<div class="grid" id="homeTrending"></div></div>
+<div class="wrap" style="padding-top:0"><div class="sec-head"><div><h2>Browse by category</h2><p>Eight ways to make something rise.</p></div><a class="btn ghost" href="categories.html">All categories →</a></div>
+<div class="cat-grid" id="homeCats"></div></div>
+<div class="wrap" style="padding-top:0"><div class="sec-head"><div><h2>⏳ Ending soon</h2><p>All-or-nothing means your pledge could be the one that tips it.</p></div><a class="btn ghost" href="explore.html">Explore more →</a></div>
+<div class="grid" id="homeEnding"></div></div>
+<div class="wrap" style="padding-top:0"><div class="sec-head"><div><h2>How FundRise works</h2><p>Trust, built into every step.</p></div></div>
+<div class="steps"><div class="step"><b class="num">1</b><h3>Creators publish everything</h3><p class="meta">Story, itemised budget, timeline and risks — verified identity and a public plan before a single taka is pledged.</p></div>
+<div class="step"><b class="num">2</b><h3>Backers pledge, risk-free</h3><p class="meta">Choose a reward tier or pledge any amount from ৳50. You are charged only if the campaign reaches its goal — cancel anytime before it closes.</p></div>
+<div class="step"><b class="num">3</b><h3>Funds flow, updates follow</h3><p class="meta">Creators receive funds within 7 days of success, then post photo updates and final accounts to every backer.</p></div></div></div>
+<div class="wrap" style="padding-top:0"><div class="sec-head"><div><h2>🌟 Recently funded</h2><p>Proof that small pledges finish big things.</p></div></div>
+<div class="grid" id="successGrid"></div></div>
+<div class="wrap" style="padding-top:0"><div class="sec-head"><div><h2>Loved by backers &amp; creators</h2></div></div>
+<div class="steps" id="testi"></div>
+<div class="cta" style="margin-top:38px"><h2>Have an idea that deserves to rise?</h2><p>Listing is free. You pay 5% only when your campaign succeeds — and our backers are generous.</p><a class="btn" href="start.html">＋ Start your campaign</a></div></div>
+</main>
+<footer><div class="foot-grid"><div><a class="logo" href="index.html">🌱Fund<b>Rise</b></a>
+<p style="opacity:.88">Bangladesh's crowdfunding home for community projects, small businesses and bright ideas — all-or-nothing funding, transparent budgets, backers first.</p></div>
+<div><h4>Discover</h4><a href="explore.html">Explore campaigns</a><a href="categories.html">Categories</a><a href="start.html">Start a campaign</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+<div><h4>The Friday letter</h4><p style="opacity:.88">Three campaigns worth your taka and one success story, every Friday morning.</p>
+<form class="news" id="newsForm"><input type="email" required placeholder="Your email" aria-label="Email for newsletter"><button class="btn coral" type="submit">Join</button></form></div></div>
+<p style="text-align:center;opacity:.72;margin-top:34px">© 2026 FundRise Ltd. · Dhanmondi, Dhaka, Bangladesh · Small pledges, rising together.</p></footer>
+<div id="toast" role="status"></div>
+<div class="modal hidden" id="modal"><div class="modal-box"><button class="icon-btn modal-x" id="modalX" aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>
